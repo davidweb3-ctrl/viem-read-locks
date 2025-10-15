@@ -1,0 +1,20 @@
+{
+  "name": "viem-read-locks",
+  "version": "1.0.0",
+  "description": "Read locks from deployed contract using Viem.js",
+  "main": "scripts/readLocks.ts",
+  "scripts": {
+    "read-locks": "tsx scripts/readLocks.ts",
+    "read-storage": "tsx scripts/readLocksStorage.ts",
+    "deploy": "forge create contracts/esRNT.sol:esRNT --rpc-url http://localhost:8545 --private-key 0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80",
+    "anvil": "anvil"
+  },
+  "dependencies": {
+    "viem": "^2.0.0",
+    "tsx": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
